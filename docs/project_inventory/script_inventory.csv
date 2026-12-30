@@ -1,0 +1,85 @@
+﻿Relative Path,File Name,Category,Initial Classification,Purpose,Execution Status,Used in Final Results,Dependencies,Final Decision
+rule_based_entity_extraction_v2.py,rule_based_entity_extraction_v2.py,Core Entity Extraction,Core runtime component,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+rule_based_entity_extraction_v3.py,rule_based_entity_extraction_v3.py,Core Entity Extraction,Core runtime component,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+rule_based_entity_extraction_v8_1.py,rule_based_entity_extraction_v8_1.py,Core Entity Extraction,Core runtime component,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+run_framework.py,run_framework.py,Core Framework,Core runtime component,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\analysis\analyze_company_address_error_sources.py,analyze_company_address_error_sources.py,Analysis / Diagnostics,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\analysis\analyze_date_error_sources.py,analyze_date_error_sources.py,Analysis / Diagnostics,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\analysis\analyze_missing_image_quality.py,analyze_missing_image_quality.py,Analysis / Diagnostics,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\analysis\analyze_v8_1_test_errors.py,analyze_v8_1_test_errors.py,Analysis / Diagnostics,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\analysis\document_visual_date_error_review.py,document_visual_date_error_review.py,Analysis / Diagnostics,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\analysis\inspect_worst_receipts.py,inspect_worst_receipts.py,Analysis / Diagnostics,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\analysis\investigate_date_errors.py,investigate_date_errors.py,Analysis / Diagnostics,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\analysis\investigate_test_ground_truth.py,investigate_test_ground_truth.py,Analysis / Diagnostics,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\dataset\analyze_sroie_entity_dataset.py,analyze_sroie_entity_dataset.py,Dataset Preparation,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\dataset\audit_sroie_entity_annotations.py,audit_sroie_entity_annotations.py,Dataset Preparation,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\dataset\download_dataset.py,download_dataset.py,Dataset Preparation,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\dataset\inspect_dataset.py,inspect_dataset.py,Dataset Preparation,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\dataset\inspect_normalized_annotations.py,inspect_normalized_annotations.py,Dataset Preparation,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\dataset\inspect_paired_training_data.py,inspect_paired_training_data.py,Dataset Preparation,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\dataset\normalize_sroie_annotations.py,normalize_sroie_annotations.py,Dataset Preparation,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\dataset\normalize_sroie_annotations_v2.py,normalize_sroie_annotations_v2.py,Dataset Preparation,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\dataset\save_dataset.py,save_dataset.py,Dataset Preparation,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\deep_learning\check_deep_learning_environment.py,check_deep_learning_environment.py,Deep Learning,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\deep_learning\train_deep_learning_entity_classifier.py,train_deep_learning_entity_classifier.py,Deep Learning,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\entity_extraction\analyze_entity_errors_v1.py,analyze_entity_errors_v1.py,Entity Extraction,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\entity_extraction\compare_v8_v8_1.py,compare_v8_v8_1.py,Entity Extraction,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\entity_extraction\inspect_v8_1_improvements.py,inspect_v8_1_improvements.py,Entity Extraction,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\entity_extraction\inspect_v8_v8_1_ground_truth.py,inspect_v8_v8_1_ground_truth.py,Entity Extraction,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\entity_extraction\rule_based_entity_extraction_v1.py,rule_based_entity_extraction_v1.py,Entity Extraction,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\entity_extraction\rule_based_entity_extraction_v4.py,rule_based_entity_extraction_v4.py,Entity Extraction,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\entity_extraction\rule_based_entity_extraction_v5.py,rule_based_entity_extraction_v5.py,Entity Extraction,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\entity_extraction\rule_based_entity_extraction_v6.py,rule_based_entity_extraction_v6.py,Entity Extraction,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\entity_extraction\rule_based_entity_extraction_v7.py,rule_based_entity_extraction_v7.py,Entity Extraction,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\entity_extraction\rule_based_entity_extraction_v8.py,rule_based_entity_extraction_v8.py,Entity Extraction,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\entity_extraction\rule_based_entity_extraction_v8_1_test.py,rule_based_entity_extraction_v8_1_test.py,Entity Extraction,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\evaluation\correct_final_consolidated_report.py,correct_final_consolidated_report.py,Evaluation,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\evaluation\create_final_consolidated_report.py,create_final_consolidated_report.py,Evaluation,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\evaluation\evaluate_company_address_date_test.py,evaluate_company_address_date_test.py,Evaluation,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\evaluation\evaluate_enhanced_all.py,evaluate_enhanced_all.py,Evaluation,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\evaluation\evaluate_multiple_receipts.py,evaluate_multiple_receipts.py,Evaluation,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\evaluation\final_consistency_correction.py,final_consistency_correction.py,Evaluation,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\evaluation\fix_final_report_source_path.py,fix_final_report_source_path.py,Evaluation,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\evaluation\reevaluate_v8_1_test_corrected.py,reevaluate_v8_1_test_corrected.py,Evaluation,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\layoutlm\run_layoutlmv3_inference.py,run_layoutlmv3_inference.py,LayoutLM,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\layoutlm\test_layoutlmv3_sroie.py,test_layoutlmv3_sroie.py,LayoutLM,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\layoutlm\verify_layoutlm_environment.py,verify_layoutlm_environment.py,LayoutLM,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\machine_learning\explain_ml_entity_classifier.py,explain_ml_entity_classifier.py,Machine Learning,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\machine_learning\train_ml_entity_classifier.py,train_ml_entity_classifier.py,Machine Learning,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\machine_learning\verify_ml_confusion_matrix.py,verify_ml_confusion_matrix.py,Machine Learning,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\maintenance\analyze_script_inventory.py,analyze_script_inventory.py,Maintenance,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\maintenance\create_script_inventory.py,create_script_inventory.py,Maintenance,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\analyze_adaptive_mean_all.py,analyze_adaptive_mean_all.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\analyze_confidence_vs_wer.py,analyze_confidence_vs_wer.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\analyze_psm6_results.py,analyze_psm6_results.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\compare_adaptive_thresholding.py,compare_adaptive_thresholding.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\compare_all_ocr_methods.py,compare_all_ocr_methods.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\compare_oem_outputs.py,compare_oem_outputs.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\compare_preprocessing.py,compare_preprocessing.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\compare_preprocessing_wer.py,compare_preprocessing_wer.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\diagnose_worsened_receipts.py,diagnose_worsened_receipts.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\evaluate_ocr.py,evaluate_ocr.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\evaluate_psm6_all.py,evaluate_psm6_all.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\extract_ocr_confidence_all.py,extract_ocr_confidence_all.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\extract_text.py,extract_text.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\extract_training_ocr_text.py,extract_training_ocr_text.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\inspect_receipt_ocr.py,inspect_receipt_ocr.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\inspect_training_ocr.py,inspect_training_ocr.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\investigate_missing_confidence.py,investigate_missing_confidence.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\test_adaptive_gaussian_all.py,test_adaptive_gaussian_all.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\test_adaptive_mean_all.py,test_adaptive_mean_all.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\test_cropping_resizing.py,test_cropping_resizing.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\test_dictionary_settings_all.py,test_dictionary_settings_all.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\test_image_preprocessing.py,test_image_preprocessing.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\test_missing_receipts_psm.py,test_missing_receipts_psm.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\test_multiple_psm.py,test_multiple_psm.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\test_oem_compatibility.py,test_oem_compatibility.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\test_otsu_all.py,test_otsu_all.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\test_psm_preprocessing.py,test_psm_preprocessing.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\ocr\test_thresholding_methods.py,test_thresholding_methods.py,OCR,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\preprocessing\preprocess_receipt.py,preprocess_receipt.py,Preprocessing,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\visualization\confidence_analysis_final_report.py,confidence_analysis_final_report.py,Visualization,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\visualization\create_missing_receipts_contact_sheet.py,create_missing_receipts_contact_sheet.py,Visualization,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\visualization\create_ml_dl_comparison_report.py,create_ml_dl_comparison_report.py,Visualization,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\visualization\visualize_receipt.py,visualize_receipt.py,Visualization,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING
+scripts\visualization\visualize_thresholding_comparison.py,visualize_thresholding_comparison.py,Visualization,Organized supporting script,TO BE VERIFIED,NOT YET VERIFIED,TO BE CONFIRMED,TO BE CHECKED,PENDING

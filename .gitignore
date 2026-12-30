@@ -1,0 +1,40 @@
+﻿# Python environments
+venv/
+.venv/
+dl_venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Dataset - retained locally
+Dataset/
+
+# Experimental outputs - retained locally
+Output/
+
+# Original backups - retained locally
+Backup/
+
+# Local archives
+date_error_receipt_images.zip
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+.idea/

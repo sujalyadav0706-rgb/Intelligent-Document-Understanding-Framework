@@ -1,0 +1,27 @@
+﻿# Core image processing and OCR
+Pillow==13.0.0
+numpy==2.5.5
+pandas==3.1.2
+opencv-python==5.1.0.95
+pytesseract==0.3.13
+
+# OCR evaluation and text matching
+jiwer==4.0.0
+rapidfuzz==4.0.1
+
+# Machine Learning and numerical processing
+scikit-learn==1.10.0
+scipy==1.18.1
+joblib==1.6.0
+
+# Data utilities
+datasets==5.2.0
+tqdm==4.70.2
+
+# Deep Learning - CPU
+torch==2.16.0+cpu
+torchvision==0.29.2+cpu
+
+# Pretrained document understanding
+transformers==5.27.1
+sentencepiece==0.2.3
